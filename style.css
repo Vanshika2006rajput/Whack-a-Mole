@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    min-height:100vh;
+
+    background:linear-gradient(
+        45deg,
+        green,
+        teal,
+        blue
+    );
+    background-size:400% 400%;
+    animation:gradient 10s ease infinite;
+    color:white;
+    text-align:center;
+}
+h1 {
+    margin-top: 20px;
+    font-size: 3rem;
+    color: orange;
+    
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px 0;
+}
+
+.info h2 {
+    color: orange;
+}
+
+.grid {
+    width: 480px;
+    height: 480px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: yellowgreen;
+    border-radius: 50%;
+    border: 5px solid green;
+    position: relative;
+    overflow: visible;
+    cursor: pointer;
+}
+/* Character image */
+.mole{
+    animation: popUp .3s ease;
+}
+
+@keyframes popUp{
+    from{
+        transform: scale(0);
+    }
+
+    to{
+        transform: scale(1);
+    }
+}
+#start{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: orange;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+#start:hover {
+    background: orangered;
+    color: black;
+}
+#restart{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: orange;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+#restart:hover {
+    background: orangered;
+    color: black;
+}
+@keyframes gradient {
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
